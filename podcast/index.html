@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Три сезони «Соціологія показала»</title>
 <meta name="description" content="Перегляди, сміх, зачіски, джерела й підручник Гідденса: 32 випуски подкасту «Соціологія показала» в цифрах.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800&family=Fira+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=1227">
 <style>#v{min-width:960px}#th{min-width:760px}#v a{cursor:pointer}
 .duel{display:grid;gap:18px;margin:8px 0 22px}.duel h3{font-size:22px}.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:36px 64px;margin-top:26px}.duo h3{margin-bottom:16px}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.links a{background:var(--heroink);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:12px 20px}.links a+a{background:none;color:inherit;box-shadow:inset 0 0 0 2px var(--heroink)}.links a:hover{text-decoration:underline}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px;margin:26px 0 40px}.three .big{font-size:clamp(44px,6vw,72px);margin-bottom:8px}.three p{margin:0}
@@ -23,7 +23,7 @@
 <section id="dzherela"><div class="w"><h2>КМІС і Градус майже нарівні</h2><p>На чиї дані ми спираємося: у скількох із 32 випусків звучить кожне джерело. KSE не рахуємо, бо я там працюю, і вона звучить у вступах.</p><div class="duo"><div><h3>Джерела даних</h3><div class="bars" id="fi"></div></div><div><h3>Поняття, про які говоримо докладно</h3><div class="bars" id="te"></div></div></div></div></section>
 <section id="roboty"><div class="w"><h2 id="an"></h2><p>Статті й книжки, про які ми говорили в усіх трьох сезонах.</p><div id="ar"></div></div></section>
 </main><footer><div class="w mut"><a href="../index.html">Брікономікс</a></div></footer>
-<script src="../data/podcast.js"></script><script src="../assets/site.js"></script>
+<script src="../data/podcast.js?v=1227"></script><script src="../assets/site.js?v=1227"></script>
 <script>
 const E=PODCAST.episodes,med=(s,k)=>median(E.filter(e=>(!s||e.s==s)&&e.views!=null&&(k===undefined||e.kind===k)).map(e=>e.views)),url=e=>'https://www.youtube.com/watch?v='+e.id;
 $('#key').innerHTML=[1,2,3].map(s=>`<span><i style="background:var(--s${s})"></i>Сезон ${s}: медіана ${num(med(s).toFixed(1))} тис.</span>`).join('');

@@ -2,7 +2,7 @@
 <meta name="claude:search" content="Брікономікс: сайт візуальної аналітики з трьома розділами. Нагороди Панінських читань, перегляди подкасту «Соціологія показала» і огляд 22 статей із соціології. Жовта шапка, великі заголовки, інтерактивні графіки.">
 <meta name="description" content="Невеликі дослідження Тимофія Бріка про соціологію, людей і кепки.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800&family=Fira+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=1227">
 <style>
 .caps{display:grid;grid-template-columns:repeat(16,1fr);gap:clamp(6px,1.2vw,16px) clamp(4px,1vw,14px);margin-top:clamp(28px,4vw,48px)}.caps a{display:block;transition:transform .15s}.caps a:hover{transform:translateY(-5px) rotate(-4deg)}
 .item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 56px;align-items:center;text-decoration:none}.item h2{margin-bottom:14px}.item:hover h2{text-decoration:underline;text-decoration-thickness:3px}
@@ -17,7 +17,7 @@
 <section><div class="w"><a class="item" href="statti/index.html"><div><h2>Ялинка, бабай і Reddit</h2><p>22 статті з чотирьох журналів соціології за 2026 рік: що питали, що знайшли і хто автори.</p><b>Читати огляд</b></div><svg id="m3" role="img" aria-label="Кількість статей за темами"></svg></a></div></section>
 </main>
 <footer><div class="w mut">Тимофій Брік, соціолог. <a href="https://tymobrik.com">tymobrik.com</a></div></footer>
-<script src="data/panina.js"></script><script src="data/podcast.js"></script><script src="data/statti.js"></script><script src="assets/site.js"></script>
+<script src="data/panina.js?v=1227"></script><script src="data/podcast.js?v=1227"></script><script src="data/statti.js?v=1227"></script><script src="assets/site.js?v=1227"></script>
 <script>
 $('#caps').innerHTML=PODCAST.episodes.map(e=>`<a href="podcast/index.html#kepky" data-tip="${e.s}×${e.e}: ${esc(e.hat||'без кепки')}" aria-label="Випуск ${e.s}×${e.e}, ${esc(e.hat||'без кепки')}">${hat(e.kind,e.c)}</a>`).join('');
 {const ys=[...new Set(PANINA.map(r=>r.y))].sort(),W=520,H=210;let s='';ys.forEach((y,i)=>{const x=16+i*(W-32)/(ys.length-1);PANINA.filter(r=>r.y==y).sort((a,b)=>(b.i=='Каразіна'||b.i2=='Каразіна')-(a.i=='Каразіна'||a.i2=='Каразіна')).forEach((r,j)=>s+=`<circle cx="${x}" cy="${168-j*27}" r="10" fill="var(--${r.i=='Каразіна'||r.i2=='Каразіна'?'s1':'off'})"/>`)});

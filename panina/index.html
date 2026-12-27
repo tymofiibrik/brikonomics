@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Хто перемагає на Панінських читаннях</title>
 <meta name="description" content="Усі нагороди конкурсу Панінських читань за 2007–2026 роки: лауреати, установи, зміни в часі.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800&family=Fira+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=1227">
 <style>.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px;margin-top:28px}@media(max-width:700px){.two{grid-template-columns:1fr}}.two .big{font-size:96px}.pair{display:flex;gap:36px;margin-top:10px}.pair span{display:block;font-size:17px;line-height:1.3}
 #grid{min-width:760px}#grid g[tabindex]{cursor:pointer}#path{min-width:640px}</style></head><body>
 <header class="top"><div class="w"><nav aria-label="Головна навігація"><a href="../index.html">Брікономікс</a><a href="./index.html" aria-current="page">Панінські читання</a><a href="../podcast/index.html">Подкаст</a><a href="../statti/index.html">Статті</a></nav>
@@ -14,7 +14,7 @@
 <section><div class="w"><h2>Знайти людину</h2><p><label for="q">Прізвище, рік або установа</label></p><input type="search" id="q" autocomplete="off"><p class="mut" id="cnt" aria-live="polite" style="margin-top:12px"></p><div class="scroll"><table><thead><tr><th>Рік</th><th>Лауреат</th><th>Нагорода</th><th>Установа на момент нагороди</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
 <section><div class="w"><h2>Звідки дані</h2><p style="margin-top:16px">Статистика конкурсу від О. Жуленьової (11.12.2025) та оголошення результатів 2026 року на isnasu.org.ua. У джерелі за 2007–2011 роки установи скорочено («Харківський університет»), їх зараховано до Каразінського, Шевченка та Франка.</p><p>Конкурси 2012–2013, 2020–2021 і 2024–2025 років підписано останнім роком. У 2019 і 2022 роках конкурсу не було. Премію Попової 2008 року поділили двоє, тому 64 нагородження — це 63 премії.</p></div></section>
 </main><footer><div class="w mut"><a href="../index.html">Брікономікс</a></div></footer>
-<script src="../data/panina.js"></script><script src="../assets/site.js"></script>
+<script src="../data/panina.js?v=1227"></script><script src="../assets/site.js?v=1227"></script>
 <script>
 const has=(r,i)=>r.i==i||r.i2==i,INST=['Каразіна','КНУ','ІС НАНУ','КПІ','ЛНУ','УКУ','Закордонні','НаУКМА','Центр міської історії','Ін-т економіки та прогнозування','Інші'],FULL={'Каразіна':'Каразінський університет','КНУ':'Університет Шевченка','ІС НАНУ':'Інститут соціології НАНУ','КПІ':'КПІ','ЛНУ':'Університет Франка','УКУ':'УКУ','НаУКМА':'Могилянка','Закордонні':'Закордонні установи','Ін-т економіки та прогнозування':'Інститут економіки та прогнозування'},nm=i=>FULL[i]||i;
 const years=[...new Set(PANINA.map(r=>r.y))].sort();let cur='Каразіна';
