@@ -18,7 +18,8 @@ window.PODCAST={
     "#ffffff"
    ],
    "date": "20250422",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Трамп"
   },
   {
    "s": 1,
@@ -36,7 +37,8 @@ window.PODCAST={
     "#ef7fa4"
    ],
    "date": "20250515",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Релігія"
   },
   {
    "s": 1,
@@ -55,7 +57,8 @@ window.PODCAST={
     "#ef7fa4"
    ],
    "date": "20250623",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Покоління"
   },
   {
    "s": 1,
@@ -70,7 +73,8 @@ window.PODCAST={
    "kind": null,
    "c": null,
    "date": "20250717",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Бульбашки"
   },
   {
    "s": 1,
@@ -88,7 +92,8 @@ window.PODCAST={
     "#246f3c"
    ],
    "date": "20250805",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Корупція"
   },
   {
    "s": 1,
@@ -106,7 +111,8 @@ window.PODCAST={
     "#1b1b1f"
    ],
    "date": "20250909",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Картонкові протести"
   },
   {
    "s": 1,
@@ -124,7 +130,8 @@ window.PODCAST={
     "#5f7a5c"
    ],
    "date": "20251006",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Репутація"
   },
   {
    "s": 1,
@@ -142,7 +149,8 @@ window.PODCAST={
     "#f2b51d"
    ],
    "date": "20251104",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Гендер"
   },
   {
    "s": 1,
@@ -160,7 +168,8 @@ window.PODCAST={
     "#1e3a8c"
    ],
    "date": "20251118",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Мігранти"
   },
   {
    "s": 1,
@@ -179,7 +188,8 @@ window.PODCAST={
     "#1e3a8c"
    ],
    "date": "20251202",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Очікування"
   },
   {
    "s": 1,
@@ -194,7 +204,8 @@ window.PODCAST={
    "kind": null,
    "c": null,
    "date": "20251216",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Традиції"
   },
   {
    "s": 1,
@@ -209,7 +220,8 @@ window.PODCAST={
    "kind": null,
    "c": null,
    "date": "20251230",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Діти"
   },
   {
    "s": 1,
@@ -228,7 +240,8 @@ window.PODCAST={
     "#3f444c"
    ],
    "date": "20260113",
-   "hair": "up"
+   "hair": "up",
+   "key": "Підсумки року"
   },
   {
    "s": 2,
@@ -250,7 +263,8 @@ window.PODCAST={
    "peak": [
     3582,
     2
-   ]
+   ],
+   "key": "Вибори й рейтинги"
   },
   {
    "s": 2,
@@ -276,7 +290,8 @@ window.PODCAST={
    "peak": [
     1561,
     2
-   ]
+   ],
+   "key": "Чотири роки війни"
   },
   {
    "s": 2,
@@ -297,7 +312,8 @@ window.PODCAST={
    "peak": [
     1863,
     4
-   ]
+   ],
+   "key": "Кохання і секс"
   },
   {
    "s": 2,
@@ -312,7 +328,8 @@ window.PODCAST={
    "kind": null,
    "c": null,
    "date": "20260310",
-   "hair": "up"
+   "hair": "up",
+   "key": "Гроші"
   },
   {
    "s": 2,
@@ -331,7 +348,8 @@ window.PODCAST={
     "#3f444c"
    ],
    "date": "20260324",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Цінності"
   },
   {
    "s": 2,
@@ -349,7 +367,8 @@ window.PODCAST={
     "#b99b6c"
    ],
    "date": "20260409",
-   "hair": "up"
+   "hair": "up",
+   "key": "Підлітки"
   },
   {
    "s": 2,
@@ -367,7 +386,8 @@ window.PODCAST={
     "#246f3c"
    ],
    "date": "20260421",
-   "hair": "up"
+   "hair": "up",
+   "key": "Штучний інтелект"
   },
   {
    "s": 2,
@@ -385,7 +405,8 @@ window.PODCAST={
     "#246f3c"
    ],
    "date": "20260505",
-   "hair": "up"
+   "hair": "up",
+   "key": "Патріотизм"
   },
   {
    "s": 2,
@@ -410,7 +431,8 @@ window.PODCAST={
    "peak": [
     3860,
     6
-   ]
+   ],
+   "key": "Як розбагатіти"
   },
   {
    "s": 2,
@@ -428,7 +450,8 @@ window.PODCAST={
     "#101014"
    ],
    "date": "20260602",
-   "hair": "loose"
+   "hair": "loose",
+   "key": "Пропаганда"
   },
   {
    "s": 2,
@@ -453,7 +476,8 @@ window.PODCAST={
    "peak": [
     116,
     3
-   ]
+   ],
+   "key": "Міфи про протести"
   },
   {
    "s": 3,
@@ -479,7 +503,8 @@ window.PODCAST={
     1074,
     3
    ],
-   "jokes": 5
+   "jokes": 5,
+   "key": "Надія і ритуали"
   },
   {
    "s": 3,
@@ -503,7 +528,8 @@ window.PODCAST={
     696,
     6
    ],
-   "jokes": 25
+   "jokes": 25,
+   "key": "IQ і PISA"
   },
   {
    "s": 3,
@@ -527,7 +553,8 @@ window.PODCAST={
     2836,
     4
    ],
-   "jokes": 5
+   "jokes": 5,
+   "key": "Мир чи перемога"
   },
   {
    "s": 3,
@@ -549,7 +576,8 @@ window.PODCAST={
     1817,
     4
    ],
-   "jokes": 18
+   "jokes": 18,
+   "key": "Хейт у соцмережах"
   },
   {
    "s": 3,
@@ -574,7 +602,8 @@ window.PODCAST={
     634,
     4
    ],
-   "jokes": 15
+   "jokes": 15,
+   "key": "Популісти"
   },
   {
    "s": 3,
@@ -596,7 +625,8 @@ window.PODCAST={
     2361,
     2
    ],
-   "jokes": 0
+   "jokes": 0,
+   "key": "Формула щастя"
   },
   {
    "s": 3,
@@ -620,7 +650,8 @@ window.PODCAST={
     2334,
     3
    ],
-   "jokes": 9
+   "jokes": 9,
+   "key": "Школа й підлітки"
   },
   {
    "s": 3,
@@ -646,7 +677,8 @@ window.PODCAST={
     1732,
     9
    ],
-   "jokes": 19
+   "jokes": 19,
+   "key": "Різдво"
   }
  ],
  "themes": [
@@ -707,139 +739,577 @@ window.PODCAST={
  "rows": 129,
  "articles": [
   {
-   "eps": "1",
+   "eps": "1-1, 3-4",
+   "ref": "Kyrychenko, Brik, van der Linden, Roozenbeek. Social identity correlates of social media engagement. Nature Communications, 2024",
+   "about": "Своя група й чужа група в українських соцмережах",
+   "url": "https://doi.org/10.1038/s41467-024-52179-8"
+  },
+  {
+   "eps": "1-1, 1-6",
+   "ref": "Onuch. EuroMaidan Protests in Ukraine: Social Media Versus Social Networks. Problems of Post-Communism, 2015",
+   "about": "Як соцмережі та знайомства виводили людей на Майдан",
+   "url": "https://doi.org/10.1080/10758216.2015.1037676"
+  },
+  {
+   "eps": "1-1",
+   "ref": "DellaPosta, Shi, Macy. Why Do Liberals Drink Lattes? American Journal of Sociology, 2015",
+   "about": "Чому стиль життя збігається з політичними поглядами",
+   "url": "https://doi.org/10.1086/681254"
+  },
+  {
+   "eps": "1-2",
+   "ref": "Brik. When Church Competition Matters? Intra-doctrinal Competition in Ukraine, 1992–2012. Sociology of Religion, 2018",
+   "about": "Конкуренція церков у регіоні підвищує релігійність",
+   "url": "https://doi.org/10.1093/socrel/sry005"
+  },
+  {
+   "eps": "1-2",
+   "ref": "Brik. Church Competition During the Pandemic: the Case of the Ukrainian Orthodox Church. Euxeinos, 2022",
+   "about": "Розділені церкви не змогли протистояти карантинним правилам держави",
+   "url": "https://doi.org/10.55337/yend6820"
+  },
+  {
+   "eps": "1-2",
+   "ref": "Whitehead, Perry. How Culture Wars Delay Herd Immunity: Christian Nationalism and Anti-vaccine Attitudes. Socius, 2020",
+   "about": "Християнський націоналізм у США повʼязаний зі скепсисом до вакцин",
+   "url": "https://doi.org/10.1177/2378023120977727"
+  },
+  {
+   "eps": "1-2",
+   "ref": "Brik, Metreveli. Shots of Faith. Розділ у книзі Orthodox Christianity and the COVID-19 Pandemic, 2023",
+   "about": "Українці з вищим християнським націоналізмом рідше хотіли вакцинуватися",
+   "url": "https://doi.org/10.4324/9781003372776-8"
+  },
+  {
+   "eps": "1-4",
+   "ref": "Christakis, Fowler. The Spread of Obesity in a Large Social Network over 32 Years. NEJM, 2007",
+   "about": "Ожиріння поширюється через соціальні звʼязки",
+   "url": "https://doi.org/10.1056/nejmsa066082"
+  },
+  {
+   "eps": "1-4",
+   "ref": "McPherson, Smith-Lovin, Cook. Birds of a Feather: Homophily in Social Networks. Annual Review of Sociology, 2001",
+   "about": "Схожі люди частіше утворюють звʼязки",
+   "url": "https://doi.org/10.1146/annurev.soc.27.1.415"
+  },
+  {
+   "eps": "1-4",
+   "ref": "Padgett, Ansell. Robust Action and the Rise of the Medici, 1400–1434. American Journal of Sociology, 1993",
+   "about": "Медічі посилилися завдяки центральному місцю в мережі родин",
+   "url": "https://doi.org/10.1086/230190"
+  },
+  {
+   "eps": "1-4",
+   "ref": "Granovetter. The Strength of Weak Ties. American Journal of Sociology, 1973",
+   "about": "Слабкі звʼязки дають нову інформацію, зокрема про роботу",
+   "url": "https://doi.org/10.1086/225469"
+  },
+  {
+   "eps": "1-4, 3-1",
    "ref": "Rabinovych, Brik, Darkovich та ін. Explaining Ukraine’s resilience. Governance, 2023",
-   "about": "Чому громади витримали вторгнення",
+   "about": "Громади з більшою кількістю партнерств виявилися стійкішими",
    "url": "https://hdl.handle.net/11250/3108089"
   },
   {
-   "eps": "1",
+   "eps": "1-5",
+   "ref": "Pop-Eleches, Robertson, Rosenfeld. Protest Participation and Attitude Change: Evidence from Ukraine’s Euromaidan Revolution. The Journal of Politics, 2022",
+   "about": "Участь у Євромайдані змінила політичні погляди учасників",
+   "url": "https://doi.org/10.1086/716302"
+  },
+  {
+   "eps": "1-5",
+   "ref": "Erlich, Gans-Morse, Nichter. Selective Bribery: When Do Citizens Engage in Corruption? Comparative Political Studies, 2024",
+   "about": "За яких умов українці готові дати хабар",
+   "url": "https://doi.org/10.1177/00104140241259444"
+  },
+  {
+   "eps": "1-5, 3-3",
+   "ref": "Erlich, Gans-Morse. Can norm-based information campaigns reduce corruption? AJPS, 2025",
+   "about": "Повідомлення про спад корупції діють краще за заклики",
+   "url": "https://doi.org/10.1111/ajps.12940"
+  },
+  {
+   "eps": "1-5",
+   "ref": "Pop-Eleches, Robertson. Do reforms reduce corruption perceptions? Evidence from police reform in Ukraine. Post-Soviet Affairs, 2024",
+   "about": "Реформа поліції поліпшила її сприйняття, ширший ефект згас",
+   "url": "https://doi.org/10.1080/1060586X.2024.2321833"
+  },
+  {
+   "eps": "1-5",
+   "ref": "Shapoval, Brik, Mylovanov та ін. Selling non-performing loans: new evidence from Ukraine. Робоча стаття, 2019",
+   "about": "Гібридний голландський аукціон збільшив виторг і конкуренцію",
+   "url": "https://oecd-opsi.org/wp-content/uploads/2020/02/Discussion-of-Results-ProZorro.Sale-NPL-Auctions-04.22.2019.pdf"
+  },
+  {
+   "eps": "1-6, 2-11",
+   "ref": "Karakai, Hatsko, Moskotina. Jung, weiblich, erfolgreich. Ukraine-Analysen 322, 2025",
+   "about": "388 учасників протесту: молодь, більшість жінки, студентів 27%",
+   "url": "https://www.bpb.de/themen/europa/ukraine-analysen/nr-322/573357/kommentar-jung-weiblich-erfolgreich-die-proteste-im-sommer-2025-fuer-die-unabhaengigkeit-der-antikorruptionsbehoerden/"
+  },
+  {
+   "eps": "1-6",
+   "ref": "Slobozhan, Brik, Sharma. Longitudinal change in language behaviour during protests: a case study of Euromaidan in Ukraine. Social Network Analysis and Mining, 2022",
+   "about": "Як змінювалася мова дописів під час Євромайдану",
+   "url": "https://doi.org/10.1007/s13278-022-00931-7"
+  },
+  {
+   "eps": "1-6",
+   "ref": "Enikolopov, Makarin, Petrova. Social Media and Protest Participation: Evidence From Russia. Econometrica, 2020",
+   "about": "Соцмережі допомагали координувати російські протести",
+   "url": "https://doi.org/10.3982/ecta14281"
+  },
+  {
+   "eps": "1-6, 2-4",
+   "ref": "Acemoglu, Robinson. Economic Origins of Dictatorship and Democracy. 2005 (книга)",
+   "about": "Як нерівність і ресурси впливають на зміну режимів",
+   "url": "https://doi.org/10.1017/cbo9780511510809"
+  },
+  {
+   "eps": "1-6, 2-4",
+   "ref": "Boix. Democracy and Redistribution. 2003 (книга)",
+   "about": "Як розподіл багатства впливає на політичний режим",
+   "url": "https://doi.org/10.1017/cbo9780511804960"
+  },
+  {
+   "eps": "1-6",
+   "ref": "Bueno de Mesquita, Smith, Siverson, Morrow. The Logic of Political Survival. 2003 (книга)",
+   "about": "Теорія селекторату: влада залежить від розміру коаліції",
+   "url": "https://doi.org/10.7551/mitpress/4292.001.0001"
+  },
+  {
+   "eps": "1-7",
+   "ref": "Putnam. Bowling Alone. 2000 (книга)",
+   "about": "Занепад соціального капіталу в Америці",
+   "url": "https://www.hks.harvard.edu/publications/bowling-alone-collapse-and-revival-american-community"
+  },
+  {
+   "eps": "1-7",
+   "ref": "Coleman. Foundations of Social Theory. 1990 (книга)",
+   "about": "Як соціальні норми тримаються на санкціях і винагородах",
+   "url": null
+  },
+  {
+   "eps": "1-7",
+   "ref": "Axelrod. The Evolution of Cooperation. 1984 (книга)",
+   "about": "Повторна взаємодія підтримує співпрацю: око за око",
+   "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation"
+  },
+  {
+   "eps": "1-7",
+   "ref": "Piskorski, Gorbatai. Testing Coleman’s Social-Norm Enforcement Mechanism: Evidence from Wikipedia. American Journal of Sociology, 2017",
+   "about": "Норми у Вікіпедії тримаються, коли покарання порушників винагороджують",
+   "url": "https://doi.org/10.1086/689816"
+  },
+  {
+   "eps": "1-8",
+   "ref": "Goldin, Rouse. Orchestrating Impartiality: The Impact of “Blind” Auditions on Female Musicians. American Economic Review, 2000",
+   "about": "Сліпі прослуховування підвищують шанси жінок потрапити в оркестр",
+   "url": "https://doi.org/10.1257/aer.90.4.715"
+  },
+  {
+   "eps": "1-8, 1-12",
+   "ref": "Стрельник. Турбота як робота: материнство у фокусі соціології. 2017 (книга)",
+   "about": "Материнство як соціальна практика і неоплачувана праця",
+   "url": "https://life.pravda.com.ua/society/2017/06/17/224736/"
+  },
+  {
+   "eps": "1-8",
+   "ref": "England. Comparable Worth: Theories and Evidence. 1992 (книга)",
+   "about": "У «жіночих» професіях менше заробляють і чоловіки",
+   "url": "https://doi.org/10.4324/9781315080857"
+  },
+  {
+   "eps": "1-8",
+   "ref": "England, Levine, Mishel. Progress toward gender equality in the United States has slowed or stalled. PNAS, 2020",
+   "about": "Поступ до гендерної рівності у США сповільнився",
+   "url": "https://doi.org/10.1073/pnas.1918891117"
+  },
+  {
+   "eps": "1-9",
+   "ref": "Vakhitov, Zaika, Kandul. Return intentions of Ukrainian refugees: The role of national identity and pride. Journal of Behavioral and Experimental Economics, 2025",
+   "about": "Сильна національна ідентичність посилює бажання повернутися",
+   "url": "https://doi.org/10.1016/j.socec.2025.102455"
+  },
+  {
+   "eps": "1-10",
+   "ref": "Соціальні очікування як чинник конструювання взаємодій в умовах суспільної нестабільності. За ред. О. Злобіної. Інститут соціології НАН України, 2025 (книга)",
+   "about": "Як українці уявляють майбутнє під час війни",
+   "url": "https://www.nas.gov.ua/storage/editor/files/socialni-ocikuvannya-yak-cinnik-konstruyuvannya-vzajemodii-v-umovax-suspilnoyi-nestabilnosti.pdf"
+  },
+  {
+   "eps": "1-11, 2-2, 2-5",
+   "ref": "Schwartz. Universals in the content and structure of values. Advances in Experimental Social Psychology, 1992",
+   "about": "Десять базових цінностей, традиція лише одна з них",
+   "url": "https://doi.org/10.1016/S0065-2601(08)60281-6"
+  },
+  {
+   "eps": "1-12",
+   "ref": "Сердюк. Маленький дорослий: дитина й дитинство в Гетьманщині XVIII ст. 2018 (книга)",
+   "about": "Дитинство в Гетьманщині за судовими справами й документами",
+   "url": "https://life.pravda.com.ua/columns/2018/12/01/234404/"
+  },
+  {
+   "eps": "1-12",
+   "ref": "Thistleton. Our Place in Time: Making unpaid work count. McKell Institute, 2023 (звіт)",
+   "about": "Немовля додає жінці 44 години неоплачуваної праці на тиждень",
+   "url": "https://mckellinstitute.org.au/wp-content/uploads/2023/09/Sept23-Our-Place-in-Time.pdf"
+  },
+  {
+   "eps": "1-12",
+   "ref": "Becker. An Economic Analysis of Fertility. NBER, 1960",
+   "about": "Народження дітей як раціональний економічний вибір",
+   "url": "https://www.nber.org/books-and-chapters/demographic-and-economic-change-developed-countries/economic-analysis-fertility"
+  },
+  {
+   "eps": "1-13",
+   "ref": "Hout, DiPrete. What we have learned: RC28’s contributions to knowledge about social stratification. Research in Social Stratification and Mobility, 2006",
+   "about": "Підсумок десятиліть досліджень нерівності й мобільності",
+   "url": "https://doi.org/10.1016/j.rssm.2005.10.001"
+  },
+  {
+   "eps": "1-13",
+   "ref": "van de Werfhorst. Is meritocracy not so bad after all? American Sociological Review, 2024",
+   "about": "У 40 країнах доступніша освіта підвищує соціальну мобільність",
+   "url": "https://doi.org/10.1177/00031224241292352"
+  },
+  {
+   "eps": "1-13",
+   "ref": "Vlasceanu та ін. Addressing climate change with behavioral science. Science Advances, 2024",
+   "about": "63 країни: короткі втручання слабко змінюють кліматичну поведінку",
+   "url": "https://doi.org/10.1126/sciadv.adj5778"
+  },
+  {
+   "eps": "1-13",
+   "ref": "Soener. Are IMF programs raising greenhouse gas emissions in the Global South? Socio-Economic Review, 2024",
+   "about": "Вимоги МВФ повʼязані зі зростанням викидів у бідніших країнах",
+   "url": "https://doi.org/10.1093/ser/mwae006"
+  },
+  {
+   "eps": "2-2",
+   "ref": "Паніотто, Грушецький. Війна і трансформація українського суспільства (2022 – березень 2025). 2025 (книга)",
+   "about": "Як війна змінила погляди українців, за даними КМІС",
+   "url": "https://book-ye.com.ua/nekhudozhnya-literatura/suspilni-nauky/sociologija/vijna-i-transformacija-ukrains-kogo-suspil-stva-2022-berezen-2025/"
+  },
+  {
+   "eps": "2-2",
+   "ref": "Українське суспільство в умовах війни. Рік 2025. За ред. Головахи, Дембіцького. Інститут соціології НАН України, 2025 (книга)",
+   "about": "Щорічний зріз змін: довіра, економіка, самопочуття",
+   "url": "https://isnasu.org.ua/publish/ukrainske-suspilstvo/issues.php"
+  },
+  {
+   "eps": "2-2",
+   "ref": "Veira-Ramos, Ivashchenko-Stadnik, Liubyva (ред.). Ukrainian Society During Wartime: Grassroots Resilience as a Mechanism for Social Transformation. Springer, 2026 (книга)",
+   "about": "Стійкість знизу як рушій суспільних змін",
+   "url": "https://doi.org/10.1007/978-3-031-97841-8"
+  },
+  {
+   "eps": "2-2, 2-4",
+   "ref": "Erikson, Goldthorpe, Portocarero. Intergenerational class mobility in three Western European societies. British Journal of Sociology, 1979",
+   "about": "Класова схема, що визначає клас за позицією в праці",
+   "url": "https://doi.org/10.2307/589632"
+  },
+  {
+   "eps": "2-2",
+   "ref": "Reeves, Venator. Sex, contraception, or abortion? Explaining class gaps in unintended childbearing. Brookings, 2015",
+   "about": "Секс однаково частий, різняться контрацепція й аборти",
+   "url": "https://www.brookings.edu/research/sex-contraception-or-abortion-explaining-class-gaps-in-unintended-childbearing/"
+  },
+  {
+   "eps": "2-3",
+   "ref": "Sapolsky. Determined: A Science of Life Without Free Will. 2023 (книга)",
+   "about": "Поведінку визначає біологія, свободи волі немає",
+   "url": "https://doi.org/10.1126/science.adk1277"
+  },
+  {
+   "eps": "2-3",
+   "ref": "Bauman. Liquid Love: On the Frailty of Human Bonds. Polity, 2003 (книга)",
+   "about": "Сучасні стосунки легко завʼязати й легко розірвати",
+   "url": "https://en.wikipedia.org/wiki/Liquid_Love_(book)"
+  },
+  {
+   "eps": "2-4",
+   "ref": "Piff та ін. Higher social class predicts increased unethical behavior. PNAS, 2012",
+   "about": "Дорогі авто частіше не пропускають пішоходів; висновок згодом заперечили",
+   "url": "https://doi.org/10.1073/pnas.1118373109"
+  },
+  {
+   "eps": "2-4",
+   "ref": "Piff. Експеримент з нечесною «Монополією» (TED, 2013)",
+   "about": "Випадкова перевага у грі робить людей зверхніми",
+   "url": "https://www.ted.com/talks/paul_piff_does_money_make_you_mean"
+  },
+  {
+   "eps": "2-4",
+   "ref": "Veblen. The Theory of the Leisure Class. 1899 (книга)",
+   "about": "Демонстративне споживання: купують, бо дорого",
+   "url": "https://www.gutenberg.org/ebooks/833"
+  },
+  {
+   "eps": "2-4",
+   "ref": "Wright. Class boundaries in advanced capitalist societies. New Left Review, 1976",
+   "about": "Менеджери мають суперечливе класове становище",
+   "url": "https://doi.org/10.64590/ppl"
+  },
+  {
+   "eps": "2-4",
+   "ref": "Przeworski, Limongi. Modernization: Theories and Facts. World Politics, 1997",
+   "about": "Багатство допомагає демократії вижити, а не виникнути",
+   "url": "https://doi.org/10.1353/wp.1997.0004"
+  },
+  {
+   "eps": "2-5, 3-2",
+   "ref": "Inglehart, Baker. Modernization, cultural change, and the persistence of traditional values. American Sociological Review, 2000",
+   "about": "Дві осі цінностей: від традиції та виживання до самовираження",
+   "url": "https://doi.org/10.2307/2657288"
+  },
+  {
+   "eps": "2-5",
+   "ref": "Стародубська. Як зрозуміти українців: кроскультурний погляд. 2024 (книга)",
+   "about": "Які сенси українці вкладають у свободу й справедливість",
+   "url": "https://book-ye.com.ua/catalog/sotsiolohiya/yak-zrozumity-ukrayintsiv-kroskulturnyj-pohlyad/"
+  },
+  {
+   "eps": "2-5",
+   "ref": "Sønderskov, Dinesen. Danish exceptionalism: explaining the unique increase in social trust over the past 30 years. European Sociological Review, 2014",
+   "about": "За 30 років данці стали значно більше довіряти людям",
+   "url": "https://doi.org/10.1093/esr/jcu073"
+  },
+  {
+   "eps": "2-5, 3-7",
+   "ref": "Arends, Brik, Herrmann, Roesel. Decentralization and trust in government. J. of Comparative Economics, 2023",
+   "about": "Після децентралізації зросла довіра до місцевої влади",
+   "url": "https://doi.org/10.1016/j.jce.2023.08.002"
+  },
+  {
+   "eps": "2-6",
+   "ref": "Elkind. Egocentrism in adolescence. Child Development, 1967",
+   "about": "Підлітки почуваються центром уваги та вважають себе унікальними",
+   "url": "https://doi.org/10.2307/1127100"
+  },
+  {
+   "eps": "2-6, 2-9",
+   "ref": "Polavieja, Platt. Nurse or mechanic? Social Forces, 2014",
+   "about": "Приклад батьків впливає на вибір «чоловічих» і «жіночих» професій",
+   "url": "https://doi.org/10.1093/sf/sou051"
+  },
+  {
+   "eps": "2-6",
+   "ref": "Szołtysek. Rethinking East-Central Europe: family systems and co-residence in the Polish-Lithuanian Commonwealth. 2015 (книга)",
+   "about": "Де молодята відселялися, а де жили з батьками",
+   "url": "https://doi.org/10.3726/978-3-0352-0327-1"
+  },
+  {
+   "eps": "2-6, 2-9",
+   "ref": "Breen, Goldthorpe. Explaining educational differentials. Rationality and Society, 1997",
+   "about": "Як родини зважують ризики, обираючи дітям освіту",
+   "url": "https://doi.org/10.1177/104346397009003002"
+  },
+  {
+   "eps": "2-6",
+   "ref": "Regnerus. How different are the adult children of parents who have same-sex relationships? Social Science Research, 2012",
+   "about": "Порівняння дорослих дітей із різних сімей; методи різко критикували",
+   "url": "https://doi.org/10.1016/j.ssresearch.2012.03.009"
+  },
+  {
+   "eps": "2-6",
+   "ref": "Durkheim. Le Suicide. 1897 (книга)",
+   "about": "Протестанти чинили самогубства частіше, ніж католики",
+   "url": null
+  },
+  {
+   "eps": "2-7",
+   "ref": "Kosmyna та ін. Your Brain on ChatGPT: accumulation of cognitive debt. arXiv, 2025",
+   "about": "Есе з ШІ: мозок працює менш активно",
+   "url": "https://doi.org/10.48550/arXiv.2506.08872"
+  },
+  {
+   "eps": "2-7",
+   "ref": "Acemoglu. The simple macroeconomics of AI. Economic Policy, 2025",
+   "about": "ШІ підвищить продуктивність лише трохи",
+   "url": "https://doi.org/10.1093/epolic/eiae042"
+  },
+  {
+   "eps": "2-7",
+   "ref": "The Rithm Project. Youth, AI, and the Relationships That Shape Them. 2026 (звіт)",
+   "about": "2383 молодих американців: крайнощі у користуванні ШІ й самотність",
+   "url": "https://www.the74million.org/article/survey-young-people-turn-to-ai-to-be-their-real-unfiltered-selves/"
+  },
+  {
+   "eps": "2-7",
+   "ref": "Latour. Reassembling the Social. 2005 (книга)",
+   "about": "Неживі обʼєкти теж діють у суспільстві",
+   "url": "https://doi.org/10.1093/oso/9780199256044.001.0001"
+  },
+  {
+   "eps": "2-8",
+   "ref": "Anderson. Imagined Communities. 1983 (книга)",
+   "about": "Нація як уявлена спільнота",
+   "url": null
+  },
+  {
+   "eps": "2-8",
+   "ref": "Черниш, Маланчук. Динаміка ідентичностей мешканців Львова і Донецька: компаративний аналіз (1994–2004 рр.)",
+   "about": "Як змінювалися ідентичності у Львові та Донецьку",
+   "url": "https://portalhistoryua.com/wp-content/uploads/2024/06/chernysh-malanchuk-2023-dynamika-identychnostej-meshkancziv-lvova-i-doneczka-komparatyvnyj-analiz-1994-2004-rr.pdf"
+  },
+  {
+   "eps": "2-8",
+   "ref": "Veira-Ramos, Liubyva, Golovakha (ред.). Ukraine in Transformation. 2020 (книга)",
+   "about": "У всіх групах зросли українська ідентичність і гордість",
+   "url": "https://doi.org/10.1007/978-3-030-24978-6"
+  },
+  {
+   "eps": "2-9",
+   "ref": "Оксамитна, Хоменко. Освітня нерівність в українському суспільстві: соціальні детермінанти освітніх переходів. Наукові записки НаУКМА, 2017",
+   "about": "Освіта батьків дедалі більше визначає шанси дітей на виш",
+   "url": "https://ekmair.ukma.edu.ua/handle/123456789/12224"
+  },
+  {
+   "eps": "2-9",
+   "ref": "Lakner, Milanovic. Global income distribution. World Bank Economic Review, 2016",
+   "about": "«Графік слона»: глобалізація оминула середній клас багатих країн",
+   "url": "https://doi.org/10.1093/wber/lhv039"
+  },
+  {
+   "eps": "2-9",
+   "ref": "Blau, Duncan. The American Occupational Structure. 1967 (книга)",
+   "about": "Статус батька впливає на сина через освіту",
+   "url": null
+  },
+  {
+   "eps": "2-9",
+   "ref": "Bourdieu, Passeron. Reproduction in Education, Society and Culture. 1970 (книга)",
+   "about": "Школа передає культурний капітал і відтворює нерівність",
+   "url": null
+  },
+  {
+   "eps": "2-10",
+   "ref": "Захарченко. Наративи масового ураження. Тактики і стратегії інформаційної війни. 2026 (книга)",
+   "about": "Як російські наративи впливають на українців",
+   "url": "https://book-ye.com.ua/nekhudozhnya-literatura/suspilni-nauky/politologija/narativi-masovogo-urazhennja-taktiki-i-strategii-informacijnoi-vijni/"
+  },
+  {
+   "eps": "2-10",
+   "ref": "Milgram. Behavioral study of obedience. J. of Abnormal and Social Psychology, 1963",
+   "about": "Люди виконують жорстокі накази авторитета",
+   "url": "https://doi.org/10.1037/h0040525"
+  },
+  {
+   "eps": "2-10",
+   "ref": "Brik, Gans-Morse, Erlich. Is Russiaʼs wartime propaganda more powerful than family bonds? Good Authority, 2022",
+   "about": "Українці про розмови з родичами в Росії",
+   "url": "https://goodauthority.org/?p=73513"
+  },
+  {
+   "eps": "2-11",
+   "ref": "Головаха, Кроник. Психологическое время личности. 1984 (книга)",
+   "about": "Як людина субʼєктивно переживає час",
+   "url": null
+  },
+  {
+   "eps": "3-1",
    "ref": "Cohen-Chen та ін., 2014",
    "about": "Надія і страх у конфлікті Ізраїлю й Палестини",
    "url": "https://jspp.psychopen.eu/index.php/jspp/article/view/4771"
   },
   {
-   "eps": "1",
+   "eps": "3-1",
    "ref": "Cardozo та ін., 2000",
    "about": "ПТСР у Косові: 17–25%",
    "url": "https://pubmed.ncbi.nlm.nih.gov/10918702/"
   },
   {
-   "eps": "1",
+   "eps": "3-1",
    "ref": "Дембіцький, стрес українців",
    "about": "69% нормальний рівень, 21% підвищений, 10% високий (жовтень 2023)",
    "url": "https://isnasu.org.ua/popsci/001_Dembitsky_-_Stress.php"
   },
   {
-   "eps": "2",
+   "eps": "3-2",
    "ref": "Bratsberg, Rogeberg. Flynn effect and its reversal are both environmentally caused. PNAS, 2018",
    "about": "IQ зростав і падав усередині тих самих родин",
    "url": "https://pubmed.ncbi.nlm.nih.gov/29891660/"
   },
   {
-   "eps": "2",
+   "eps": "3-2",
    "ref": "Ritchie, Tucker-Drob. How much does education improve intelligence? Psychological Science, 2018",
    "about": "1–5 балів IQ за рік навчання",
    "url": "https://pubmed.ncbi.nlm.nih.gov/29911926/"
   },
   {
-   "eps": "2",
+   "eps": "3-2",
    "ref": "Feyrer, Politi, Weil. Йодування солі у США. JEEA, 2017 (NBER w19233)",
    "about": "Приріст IQ для чверті населення з найбільшим дефіцитом",
    "url": "https://www.nber.org/papers/w19233"
   },
   {
-   "eps": "2",
+   "eps": "3-2",
    "ref": "Стаття про чорний пластик. Chemosphere, 2024 (розбір Scientific American)",
    "about": "Помилка в розрахунку у 10 разів",
    "url": "https://www.scientificamerican.com/article/study-miscalculation-has-everyone-talking-about-black-plastic-spatulas-again/"
   },
   {
-   "eps": "2",
+   "eps": "3-2",
    "ref": "Frederick, 2005",
    "about": "Тест когнітивної рефлексії",
    "url": "https://www.aeaweb.org/articles?id=10.1257/089533005775196732"
   },
   {
-   "eps": "2",
-   "ref": "Inglehart, Baker",
-   "about": "Модернізація і цінності",
-   "url": "http://www.louischauvel.org/inglehartbaker.pdf"
-  },
-  {
-   "eps": "2",
+   "eps": "3-2",
    "ref": "NBER w35720",
    "about": "Юристи та ШІ: допомогло досвідченим",
    "url": "https://www.nber.org/papers/w35720"
   },
   {
-   "eps": "3",
-   "ref": "Erlich, Gans-Morse. Can norm-based information campaigns reduce corruption? AJPS",
-   "about": "Кампанії проти хабарів дають помірний ефект",
-   "url": "https://ajps.org/2025/01/15/can-norm-based-information-campaigns-reduce-corruption/"
-  },
-  {
-   "eps": "3",
+   "eps": "3-3",
    "ref": "The Word Is Not Enough: Perceived Corruption in Ukraine. NBER w35251",
    "about": "Новини про покарання не зменшують відчуття корупції",
    "url": "https://www.nber.org/papers/w35251"
   },
   {
-   "eps": "3, 4",
+   "eps": "3-3, 3-4",
    "ref": "Brady та ін. Emotion shapes the diffusion of moralized content. PNAS, 2017",
    "about": "+20% поширення за кожне морально-емоційне слово",
    "url": "https://pubmed.ncbi.nlm.nih.gov/28652356/"
   },
   {
-   "eps": "4",
-   "ref": "Kyrychenko, Brik, van der Linden, Roozenbeek. Nature Communications, 2024",
-   "about": "У війну солідарність збирає більше, ніж ворожість",
-   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11445580/"
-  },
-  {
-   "eps": "4",
+   "eps": "3-4",
    "ref": "Hangartner та ін. Empathy-based counterspeech. PNAS, 2021",
    "about": "Емпатія зменшує расистські дописи",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8685915"
   },
   {
-   "eps": "5",
+   "eps": "3-5",
    "ref": "Onuch, Hale. The Zelensky Effect. 2022 (книга)",
    "about": "Зеленський і громадянська ідентичність",
    "url": "https://academic.oup.com/book/46150"
   },
   {
-   "eps": "6",
+   "eps": "3-6",
    "ref": "Lyubomirsky, King, Diener. Does happiness lead to success? Psychological Bulletin, 2005",
    "about": "225 досліджень: щастя передує успіху",
    "url": "https://pubmed.ncbi.nlm.nih.gov/16351326/"
   },
   {
-   "eps": "6",
+   "eps": "3-6",
    "ref": "Easterlin (Істерлін), 1974",
    "about": "Багатство країни і щастя",
    "url": null
   },
   {
-   "eps": "6",
+   "eps": "3-6",
    "ref": "Dunn, Aknin, Norton. Science, 2008",
    "about": "Витрати на інших роблять щасливішими",
    "url": null
   },
   {
-   "eps": "7",
-   "ref": "Arends, Brik, Herrmann, Roesel. Decentralization and trust in government. J. of Comparative Economics, 2023",
-   "about": "Реформа підняла довіру до місцевої влади",
-   "url": "https://ideas.repec.org/a/eee/jcecon/v51y2023i4p1356-1365.html"
-  },
-  {
-   "eps": "7",
+   "eps": "3-7",
    "ref": "Sapolsky, Share. A Pacific Culture among Wild Baboons. PLoS Biology, 2004",
    "about": "Зграя без агресивних самців стала мирнішою",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC387274"
   },
   {
-   "eps": "8",
+   "eps": "3-8",
    "ref": "Peisakhin. Cultural Legacies: Persistence and Transmission. 2015",
    "about": "Імперський кордон досі видно в поглядах",
    "url": "https://ideas.repec.org/h/spr/stpocp/978-3-319-15551-7_2.html"
