@@ -1245,7 +1245,7 @@ window.PODCAST={
   {
    "eps": "3-2",
    "ref": "Стаття про чорний пластик. Chemosphere, 2024 (розбір Scientific American)",
-   "about": "Помилка в розрахунку у 10 разів",
+   "about": "Приклад помилки, а не джерело: автори неправильно порахували, і ризик вийшов завищеним у 10 разів. Згадали, щоб показати, навіщо потрібна математика",
    "url": "https://www.scientificamerican.com/article/study-miscalculation-has-everyone-talking-about-black-plastic-spatulas-again/"
   },
   {

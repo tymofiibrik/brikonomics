@@ -24,7 +24,7 @@
 <section id="dzherela"><div class="w"><h2>КМІС і Градус майже нарівні</h2><p>На чиї дані ми спираємося: у скількох із 32 випусків звучить кожне джерело. KSE не рахуємо, бо я там працюю, і вона звучить у вступах.</p><div class="duo"><div><h3>Джерела даних</h3><div class="bars" id="fi"></div></div><div><h3>Поняття, про які говоримо докладно</h3><div class="bars" id="te"></div></div></div></div></section>
 <section id="roboty"><div class="w"><h2 id="an"></h2><p>Статті й книжки, про які ми говорили в усіх трьох сезонах.</p><div id="ar"></div></div></section>
 </main><footer><div class="w mut"><a href="../index.html">Брікономікс</a></div></footer>
-<script src="../data/podcast.js?v=1227"></script><script src="../assets/site.js?v=1227"></script>
+<script src="../data/podcast.js?v=1228"></script><script src="../assets/site.js?v=1227"></script>
 <script>
 const E=PODCAST.episodes,med=(s,k)=>median(E.filter(e=>(!s||e.s==s)&&e.views!=null&&(k===undefined||e.kind===k)).map(e=>e.views)),url=e=>'https://www.youtube.com/watch?v='+e.id;
 $('#key').innerHTML=[1,2,3].map(s=>`<span><i style="background:var(--s${s})"></i>Сезон ${s}: медіана ${num(med(s).toFixed(1))} тис.</span>`).join('');
