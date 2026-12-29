@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Брікономікс</title>
-<meta name="claude:search" content="Брікономікс: сайт візуальної аналітики з трьома розділами. Нагороди Панінських читань, перегляди подкасту «Соціологія показала» і огляд 22 статей із соціології. Жовта шапка, великі заголовки, інтерактивні графіки.">
+<meta name="claude:search" content="Брікономікс: сайт візуальної аналітики з трьома розділами. Нагороди Панінських читань, перегляди подкасту «Соціологія показала» і рейтинг 22 статей із соціології. Жовта шапка, великі заголовки, інтерактивні графіки.">
 <meta name="description" content="Невеликі дослідження Тимофія Бріка про соціологію, людей і кепки.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@800&family=Fira+Sans:wght@400;600&display=swap">
 <link rel="stylesheet" href="assets/style.css?v=1227">
@@ -14,10 +14,10 @@
 <main>
 <section><div class="w"><a class="item" href="panina/index.html"><div><h2>Хто перемагає на Панінських читаннях</h2><p>64 нагороди за 2007–2026 роки. Харків попереду.</p><b>Дивитися всіх лауреатів</b></div><svg id="m1" role="img" aria-label="Нагороди за роками, виділено Каразінський університет"></svg></a></div></section>
 <section><div class="w"><a class="item" href="podcast/index.html"><div><h2>Три сезони «Соціологія показала»</h2><p>32 випуски. Третій сезон дивляться вчетверо більше, ніж другий, сміємося кожні три хвилини, а кепка нарешті спрацювала.</p><b>Дивитися випуски, сміх, теми й кепки</b></div><svg id="m2" role="img" aria-label="Перегляди 32 випусків за сезонами"></svg></a></div></section>
-<section><div class="w"><a class="item" href="statti/index.html"><div><h2>Ялинка, бабай і Reddit</h2><p>22 статті з чотирьох журналів соціології за 2026 рік: що питали, що знайшли і хто автори.</p><b>Читати огляд</b></div><svg id="m3" role="img" aria-label="Кількість статей за темами"></svg></a></div></section>
+<section><div class="w"><a class="item" href="statti/index.html"><div><h2>Ялинка, бабай і Reddit</h2><p>Мій особистий рейтинг соціологічних публікацій 2026: 22 статті з чотирьох журналів.</p><b>Читати рейтинг</b></div><svg id="m3" role="img" aria-label="Кількість статей за темами"></svg></a></div></section>
 </main>
 <footer><div class="w mut">Тимофій Брік, соціолог. <a href="https://tymobrik.com">tymobrik.com</a></div></footer>
-<script src="data/panina.js?v=1227"></script><script src="data/podcast.js?v=1228"></script><script src="data/statti.js?v=1229"></script><script src="assets/site.js?v=1227"></script>
+<script src="data/panina.js?v=1227"></script><script src="data/podcast.js?v=1228"></script><script src="data/statti.js?v=1230"></script><script src="assets/site.js?v=1227"></script>
 <script>
 $('#caps').innerHTML=PODCAST.episodes.map(e=>`<a href="podcast/index.html#kepky" data-tip="${e.s}×${e.e}: ${esc(e.hat||'без кепки')}" aria-label="Випуск ${e.s}×${e.e}, ${esc(e.hat||'без кепки')}">${hat(e.kind,e.c)}</a>`).join('');
 {const ys=[...new Set(PANINA.map(r=>r.y))].sort(),W=520,H=210;let s='';ys.forEach((y,i)=>{const x=16+i*(W-32)/(ys.length-1);PANINA.filter(r=>r.y==y).sort((a,b)=>(b.i=='Каразіна'||b.i2=='Каразіна')-(a.i=='Каразіна'||a.i2=='Каразіна')).forEach((r,j)=>s+=`<circle cx="${x}" cy="${168-j*27}" r="10" fill="var(--${r.i=='Каразіна'||r.i2=='Каразіна'?'s1':'off'})"/>`)});
