@@ -17,7 +17,7 @@
 <section><div class="w"><a class="item" href="statti/index.html"><div><h2>Ялинка, бабай і Reddit</h2><p>22 статті з чотирьох журналів соціології за 2026 рік: що питали, що знайшли і хто автори.</p><b>Читати огляд</b></div><svg id="m3" role="img" aria-label="Кількість статей за темами"></svg></a></div></section>
 </main>
 <footer><div class="w mut">Тимофій Брік, соціолог. <a href="https://tymobrik.com">tymobrik.com</a></div></footer>
-<script src="data/panina.js?v=1227"></script><script src="data/podcast.js?v=1228"></script><script src="data/statti.js?v=1227"></script><script src="assets/site.js?v=1227"></script>
+<script src="data/panina.js?v=1227"></script><script src="data/podcast.js?v=1228"></script><script src="data/statti.js?v=1229"></script><script src="assets/site.js?v=1227"></script>
 <script>
 $('#caps').innerHTML=PODCAST.episodes.map(e=>`<a href="podcast/index.html#kepky" data-tip="${e.s}×${e.e}: ${esc(e.hat||'без кепки')}" aria-label="Випуск ${e.s}×${e.e}, ${esc(e.hat||'без кепки')}">${hat(e.kind,e.c)}</a>`).join('');
 {const ys=[...new Set(PANINA.map(r=>r.y))].sort(),W=520,H=210;let s='';ys.forEach((y,i)=>{const x=16+i*(W-32)/(ys.length-1);PANINA.filter(r=>r.y==y).sort((a,b)=>(b.i=='Каразіна'||b.i2=='Каразіна')-(a.i=='Каразіна'||a.i2=='Каразіна')).forEach((r,j)=>s+=`<circle cx="${x}" cy="${168-j*27}" r="10" fill="var(--${r.i=='Каразіна'||r.i2=='Каразіна'?'s1':'off'})"/>`)});
